@@ -3,10 +3,10 @@
 Full stack developer in New Delhi. I like building products end to end.
 
 ### Building now
-**[Pichu](https://pichux.vercel.app)**: approve your AI coding agent from your phone.
+**[PocketNod](https://pocketnod.vercel.app)**: approve your AI coding agent from your phone.
 Works with Claude Code and OpenCode, through Telegram or Slack.
 
-    npm install -g @itztushar/pichu
+    npm install -g @itztushar/pocketnod
 
 ### Previously, at Sarvatman Infotech (intern)
 - **[BidOnBuy](https://bidonbuy.com)**: real-time auctions with Socket.io, Redis and Postgres
